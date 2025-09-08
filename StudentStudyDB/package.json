@@ -1,0 +1,19 @@
+{
+  "name": "studentstudydb",
+  "version": "1.0.0",
+  "description": "\"Assignment for Student Study Application with Sheets\"",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GuruCharan098/AssignmentForStudentStudy.git"
+  },
+  "author": "\"Guru charan das\"",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/GuruCharan098/AssignmentForStudentStudy/issues"
+  },
+  "homepage": "https://github.com/GuruCharan098/AssignmentForStudentStudy#readme"
+}
